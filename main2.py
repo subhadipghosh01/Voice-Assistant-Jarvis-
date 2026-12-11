@@ -24,7 +24,7 @@ def weather():
             city=r.recognize_google(audio)
 
 
-            api_key="8d6833f1d35b4b8c88b135219261311"
+            api_key="**********"
             
             url=f"https://api.weatherapi.com/v1/current.json?key={api_key}&q={city},India"
             
